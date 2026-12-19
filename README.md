@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Yuechun Sun, an 19-year-old undergraduate at the School of the Gifted Young, University of Science and Technology of China, majoring in Data Science and Big Data Technology. I’m currently advised by Prof. Kexin Pei (University of Chicago). My research interests include Artificial Intelligence, Programming Language, and Inference.
+I am Yuechun Sun, an 19-year-old undergraduate at the School of the Gifted Young, University of Science and Technology of China, majoring in Data Science and Big Data Technology. I am currently advised by Prof. Kexin Pei (University of Chicago) and Prof. Alvin Cheung (University of California, Berkeley). My research interests include Artificial Intelligence, Programming Language, and Inference.
 
 <!--
 **Etha-Sun/Etha-Sun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
